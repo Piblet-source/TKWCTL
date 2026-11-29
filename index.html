@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Knight Who Came Too Late</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app" id="app">
+    <!-- Background atmosphere -->
+    <div class="atmosphere" aria-hidden="true">
+      <div class="particles" id="particles"></div>
+    </div>
+
+    <!-- Story container -->
+    <main class="story-container" role="main">
+      <!-- Progress indicator -->
+      <nav class="progress" aria-label="Story progress">
+        <div class="progress-bar" id="progressBar"></div>
+        <div class="progress-dots" id="progressDots" aria-hidden="true"></div>
+      </nav>
+
+      <!-- Story content -->
+      <article class="story-card" id="storyCard">
+        <button class="music-toggle" id="musicToggle" aria-label="Toggle background music" aria-pressed="false" title="Toggle Music">
+          <svg class="music-icon music-on" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+          <svg class="music-icon music-off" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+            <line x1="1" y1="1" x2="23" y2="23"></line>
+          </svg>
+        </button>
+        <header class="story-header">
+          <h1 class="story-title">The Knight Who Came Too Late</h1>
+          <p class="story-subtitle">An Interactive Tale</p>
+        </header>
+
+        <div class="story-content" id="storyContent">
+          <!-- Scene text rendered here -->
+        </div>
+
+        <!-- Choices -->
+        <div class="choices" id="choices" role="group" aria-label="Story choices"></div>
+
+        <!-- Ending display -->
+        <div class="ending" id="ending" hidden>
+          <div class="ending-icon" aria-hidden="true"></div>
+          <h2 class="ending-title"></h2>
+          <div class="ending-text"></div>
+          <button class="btn btn-restart" id="restartBtn">Begin Again</button>
+        </div>
+      </article>
+
+      <!-- Path history -->
+      <aside class="path-history" id="pathHistory" aria-label="Your journey">
+        <h3>Your Path</h3>
+        <ol class="path-steps" id="pathSteps"></ol>
+      </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Based on "The Knight Who Came Too Late" — Interactive adaptation</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
